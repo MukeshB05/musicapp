@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Resonance</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="nav_library">Library</string>
+    <string name="search_hint">Search songs, albums, artists, playlists…</string>
+    <string name="action_import_audio">Import Audio</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_next">Next track</string>
+    <string name="action_previous">Previous track</string>
+    <string name="action_shuffle">Toggle shuffle</string>
+    <string name="action_repeat">Toggle repeat mode</string>
+    <string name="action_favorite">Toggle favorite</string>
+    <string name="action_queue">Open queue</string>
+    <string name="action_lyrics">Synced lyrics</string>
+    <string name="action_equalizer">Audio Equalizer</string>
+    <string name="equalizer_title">Studio Equalizer</string>
+    <string name="equalizer_subtitle">5-Band Parametric Response &amp; DSP</string>
+    <string name="equalizer_reset">Reset Flat</string>
+    <string name="bass_boost_label">Bass Boost</string>
+    <string name="virtualizer_label">Spatial Width</string>
+    <string name="lyrics_title">Synced Lyrics</string>
+    <string name="lyrics_auto_scroll">Auto-Scroll</string>
+    <string name="lyrics_unavailable">Lyrics are not available for this track.</string>
+    <string name="empty_favorites">No liked tracks yet. Tap the heart on any song to save it here.</string>
+    <string name="empty_search">No matching songs, albums, or artists found.</string>
+    <string name="error_network">Unable to reach music catalog. Check your connection or play offline studio tracks.</string>
+</resources>

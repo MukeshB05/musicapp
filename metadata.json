@@ -1,0 +1,6 @@
+{
+  "name": "Resonance",
+  "description": "Hi-Fi Music Player with 5-band audio equalizer, presets, streaming catalog, and auto-scrolling synced lyrics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
